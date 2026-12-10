@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>U Mirror Studio | Photography & Films by Nishika Sahan</title>
+<meta name="description" content="U Mirror Studio by Nishika Sahan: cinematic wedding photography, wedding films, graduation, baby shoots, portraits and music videos in Sri Lanka.">
+<meta property="og:title" content="U Mirror Studio | Photography & Films">
+<meta property="og:description" content="Every frame tells a story. Wedding photography and cinematic films by Nishika Sahan.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23050505'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23c9a24b' font-family='Georgia'%3EU%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro" role="presentation"><div class="lg"><img class="pu" src="assets/images/logo-u.png" alt=""><img class="pm" src="assets/images/logo-mirror.png" alt=""><img class="pb" src="assets/images/logo-by.png" alt=""><img class="ps" src="assets/images/logo-studio.png" alt=""></div><button class="skip" id="skip" type="button">Skip</button></div>
+<nav><a class="logo" href="#home">U MIRROR STUDIO</a>
+<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#why">Why us</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#prices">Prices</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<header class="hero" id="home">
+<!-- Hero video is set in config.js (heroVideo) -->
+<video id="heroVideo" autoplay muted loop playsinline></video>
+<div><h1 class="hlogo"><img src="assets/images/logo-full.png" alt="U Mirror Studio by Nishika Sahan"></h1><p class="sub">PHOTOGRAPHY | FILMS</p>
+<p class="tag">Every frame tells a story.</p>
+<a class="btn solid" href="#contact">Book your date</a></div>
+</header>
+<div class="mq" aria-hidden="true"><div class="mqt" id="mqt"></div></div>
+<hr class="rule">
+
+<section id="about"><h2>About</h2>
+<p class="lead" id="aboutText">Nishika Sahan is a photographer and filmmaker who shoots weddings, portraits, events and films with a cinematic eye. Every project is planned around your story, then shot and graded to feel like a film.</p>
+<div class="grid"><div class="ph wide" data-slot="about"><span>Add your portrait</span></div></div></section>
+
+<section id="services"><h2>Services</h2><p class="lead">Photography and video, from a single day to a full production.</p>
+<div class="grid" id="svcgrid"></div></section>
+<hr class="rule">
+
+<section id="work"><h2>Our work</h2><p class="lead">Four ways we tell stories.</p>
+
+<div class="work" id="wedding-videography"><div class="txt"><h3>Wedding videography / Wedding photography</h3><p>Your day as a film you can rewatch for years, and as photographs that last a lifetime.</p><a class="btn" href="#contact">Enquire</a></div><div class="ph wide" data-slot="video1"><span>Add wedding film</span></div></div>
+
+<div class="work" id="short-films"><div class="txt"><h3>Short films / Cinematic videos</h3><p>Cinematic stories and videos with a film look.</p><a class="btn" href="#contact">Enquire</a></div><div class="ph wide" data-slot="film1"><span>Add cinematic video</span></div></div>
+<div class="work" id="graduation"><div class="txt"><h3>Graduation photography</h3><p>Convocation days and portrait sessions, shot on campus and in the studio.</p><a class="btn" href="#contact">Enquire</a></div><div class="gal" id="gradgal"></div></div>
+<div class="work" id="baby-shoot"><div class="txt"><h3>Baby shoot</h3><p>Sweet little moments and childhood stories, captured naturally.</p><a class="btn" href="#contact">Enquire</a></div><div class="gal" id="babygal"></div></div>
+<div class="work" id="portrait"><div class="txt"><h3>Portrait photography</h3><p>Natural light portraits and stylish photo sessions, shot on location.</p><a class="btn" href="#contact">Enquire</a></div><div class="gal" id="portraitgal"></div></div>
+</section>
+<hr class="rule">
+
+<section id="why"><h2>Why choose us</h2>
+<div class="grid" id="whygrid"></div></section>
+
+<section id="testimonials"><h2>Testimonials</h2>
+<div class="grid" id="testgrid"></div>
+<div class="rev"><h3>Leave a review</h3><p class="s">Choose your stars and write a few words. It opens in WhatsApp so you can send it to us.</p>
+<form id="rf"><div class="rate" id="rate" role="group" aria-label="Star rating"><button type="button" data-v="1" aria-label="1 star">★</button><button type="button" data-v="2" aria-label="2 stars">★</button><button type="button" data-v="3" aria-label="3 stars">★</button><button type="button" data-v="4" aria-label="4 stars">★</button><button type="button" data-v="5" aria-label="5 stars">★</button></div>
+<input id="rn" placeholder="Your name" required><input id="rt" placeholder="Event (for example Wedding or Graduation)"><textarea id="rm" rows="4" placeholder="Tell us about your experience" required></textarea>
+<button class="btn solid" type="submit">Send review on WhatsApp</button><p class="note" id="rnote" role="status"></p></form></div>
+</section>
+<hr class="rule">
+
+<section id="prices"><h2>Starting prices</h2><p class="lead">Our packages start from these prices. The final price depends on the hours, location and what you need.</p>
+<div class="grid" id="pricegrid"></div>
+<div class="terms"><h3>Pricing terms</h3><ul id="termslist"></ul></div></section>
+<hr class="rule">
+
+<section id="contact"><h2>Book your date</h2><p class="lead">Tell us about your event. We reply on WhatsApp fastest.</p>
+<form id="f"><input id="n" placeholder="Your name" required><input id="d" placeholder="Event type and date" required><textarea id="m" rows="4" placeholder="Anything else we should know"></textarea><button class="btn solid" type="submit">Send on WhatsApp</button></form>
+<div class="links"><a id="wa1" href="#">WhatsApp</a><a id="fb" href="#">Facebook (Studio)</a><a id="fb2" href="#">Facebook (Films)</a><a id="ig" href="#">Instagram</a><a id="tt" href="#">TikTok</a></div></section>
+
+<footer>© <span id="y"></span> U MIRROR STUDIO · Photography | Films · by Nishika Sahan</footer>
+<a class="wa" id="wa2" href="#">Book on WhatsApp</a>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
